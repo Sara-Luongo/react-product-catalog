@@ -1,8 +1,9 @@
-import HelloClasse154 from "./components/HelloClasse154";
+import ProductList from "./components/ProductList";
 
 function App() {
-  return (
-    <HelloClasse154 />
+  return (<>
+    <ProductList />
+  </>
   );
 }
 export default App;
